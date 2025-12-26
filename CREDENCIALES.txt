@@ -35,7 +35,7 @@ Dashboard: http://localhost/sistemaTutoria/index.php?c=dashboard&a=docente
 Permisos:
 - Ver lista de estudiantes
 - [Próximamente] Gestionar tutorías
-- [Próximamente] Registrar fichas
+- [Próximamente] Registrar fi chas
 
 ==============================================================
 👨‍🎓 ESTUDIANTE

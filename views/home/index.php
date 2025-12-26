@@ -688,28 +688,32 @@
                         <div class="contact-icon">🏛️</div>
                         <div class="contact-text">
                             <span>Dirección</span>
-                            <strong>Av. Universitaria s/n, Urb. Bellamar, Nuevo Chimbote</strong>
+                            <a href="https://www.google.com/maps/place/Universidad+Nacional+del+Santa/@-9.1208895,-78.5133316,3a,75y,90t/data=!3m8!1e2!3m6!1sCIHM0ogKEICAgID0q-KcswE!2e10!3e12!6shttps:%2F%2Flh3.googleusercontent.com%2Fgps-cs-s%2FAG0ilSww9kuY89DOs-FYjhmEsS5cJoJAE-XvdyPFWKx0RPzPu6_oI9RN8rmKffNABR2HjkWYMku6csk3809GwtKYG4yHbaozsMOljNzsCKkQaOgcOOg5aknc94a_vTxGx2N2sU6hffbw%3Dw114-h86-k-no!7i4128!8i3096!4m11!1m2!2m1!1suniversidad+nacional+del+santa!3m7!1s0x91ab85b6e5dd17f7:0x312b6d072bcbbe50!8m2!3d-9.1208895!4d-78.5133316!10e5!15sCh51bml2ZXJzaWRhZCBuYWNpb25hbCBkZWwgc2FudGGSARFwdWJsaWNfdW5pdmVyc2l0eeABAA!16s%2Fg%2F122dlq01?entry=ttu&g_ep=EgoyMDI1MTIwOS4wIKXMDSoASAFQAw%3D%3D" target="_blank">
+                                <strong>Av. Universitaria s/n, Urb. Bellamar, Nuevo Chimbote</strong>
+                            </a>
                         </div>
                     </div>
                     <div class="contact-item">
                         <div class="contact-icon">📞</div>
                         <div class="contact-text">
                             <span>Teléfono</span>
-                            <strong>(043) 310-445</strong>
+                            <strong>+51 943914280</strong>
                         </div>
                     </div>
                     <div class="contact-item">
                         <div class="contact-icon">📧</div>
                         <div class="contact-text">
                             <span>Email</span>
-                            <strong>tutoria@uns.edu.pe</strong>
+                            <strong>sistemaTutoria@uns.edu.pe</strong>
                         </div>
                     </div>
                     <div class="contact-item">
                         <div class="contact-icon">🌐</div>
                         <div class="contact-text">
-                            <span>Sitio Web</span>
-                            <strong>www.uns.edu.pe</strong>
+                            <a href="https://registro.uns.edu.pe/udemsi/" target="_blank">
+                                <span>Sitio Web</span>
+                                <strong>www.uns.edu.pe</strong>
+                            </a>
                         </div>
                     </div>
                 </div>
@@ -745,11 +749,12 @@
                     </ul>
                 </div>
                 <div class="footer-column">
-                    <h4>Universidad</h4>
+                    <h4>Universida
+                        d</h4>
                     <ul>
                         <li><a href="https://www.uns.edu.pe" target="_blank">Portal UNS</a></li>
-                        <li><a href="#">Bienestar Universitario</a></li>
-                        <li><a href="#">Contacto</a></li>
+                        <li><a href="https://www.uns.edu.pe/#/bienestar-universitario/u-bienestar-estudiantil">Bienestar Universitario</a></li>
+                        <li><a href="https://www.uns.edu.pe/#/directorio/directorio-telefonico">Contacto</a></li>
                     </ul>
                 </div>
             </div>
